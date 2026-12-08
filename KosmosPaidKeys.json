@@ -69,9 +69,10 @@
             "ANANDTOXIC",
             "Brainrot_stealer444"
         ],
-        "roblox_username": "    },
+        "roblox_username": "Brainrot_stealer444"
+    },
     "KoSMO-A1A9-S9L5": {
-        "hwid": "D892324B-FC5B-4733-9994-74815B78B435",
+        "hwid": "",
         "hwid_bound": "no",
         "used": false,
         "rank": "Pro",
@@ -82,8 +83,7 @@
         "expires_at": "2026-12-05T01:12:50+00:00",
         "expires_ts": 1796433170,
         "bound_at": "",
-        "roblox_usernames": [
-        ],
-        "roblox_username": "Brainrot_stealer444"
+        "roblox_usernames": [],
+        "roblox_username": ""
     }
 }
